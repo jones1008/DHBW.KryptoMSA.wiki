@@ -1,4 +1,4 @@
 - [ ] Komponenten rsa und shift erstellen (trigeha)
 - [ ] Komponenten rsa_cracker und shift_cracker (trigeha)
-- [ ] CryptoManager erstellen (trigeha)
-- [ ] HSQLDB-Funktionen erstellen (jones1008)
+- [x] CryptoManager erstellen (trigeha)
+- [x] HSQLDB-Funktionen erstellen (jones1008)
